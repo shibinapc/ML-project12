@@ -16,7 +16,7 @@ st.write("Fill in the car details below to predict the price:")
 
 # --- User Inputs ---
 company = st.selectbox("Select Company", ['toyota', 'honda', 'bmw', 'audi', 'chevrolet', 'nissan', 'mazda'])  # Example values
-body_style = st.selectbox("Body Style", ['sedan', 'hatchback', 'wagon', 'suv'])
+body_style = st.selectbox("Body Style", ['sedan', 'hatchback', 'wagon'])
 engine_type = st.selectbox("Engine Type", ['dohc', 'ohc', 'ohcf', 'rotor'])
 num_cylinders = st.number_input("Number of Cylinders")
 
